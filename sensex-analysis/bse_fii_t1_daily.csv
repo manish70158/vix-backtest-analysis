@@ -76,3 +76,4 @@ date,day_of_week,sensex_open,sensex_high,sensex_low,sensex_close,actual_range_pc
 2026-12-23,Wednesday,82779.0,83070.55,82347.31,82815.05,0.87,0.04,Down to Up,13.38,13.07,-11.0,3570.0,3100.0,FII Neutral,459.0,Neutral,-174.0,-24709.0,-10894.0,PRO Mildly Bearish,-13989.0,Neutral
 2026-12-24,Thursday,82990.57,82998.66,82102.55,82141.19,1.08,-1.02,Top to Down,13.07,12.65,-10.0,-45881.0,-7975.0,FII Mildly Bearish,-37916.0,Mildly Bearish,54.0,25197.0,9927.0,PRO Neutral,15324.0,Neutral
 2026-12-28,Monday,82198.13,82570.64,81864.4,82479.22,0.86,0.34,Down to Up,12.65,12.94,-30.0,51496.0,36220.0,FII Hedging (bought puts >20K),15246.0,Neutral,-348.0,10620.0,6101.0,PRO Neutral,4171.0,Neutral
+2026-12-29,Tuesday,82689.33,82747.95,81795.52,81906.22,1.15,-0.95,Top to Down,12.94,13.1,47.0,7553.0,-28745.0,FII Confident (sold puts >20K),36345.0,Mildly Bullish,202.0,22260.0,-53070.0,PRO Confident (sold puts >20K),75532.0,Bullish
